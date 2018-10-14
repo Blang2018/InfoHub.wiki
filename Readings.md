@@ -8,11 +8,11 @@
 
 ---
 ## Papers:
-* 
+* [Metropolis-Hastings](https://github.com/Blang2018/InfoHub/blob/master/Readings/metropolis-hastings.pdf)
 
 ---
 ## Notes:
-* 
+* [HMM Intro](https://github.com/Blang2018/InfoHub/blob/master/Readings/HMM.pdf)
 
 ---
 ## Articles:
