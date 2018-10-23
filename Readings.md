@@ -16,6 +16,6 @@
 
 ---
 ## Articles:
-*
+* [A decent intro to ESS](https://golem.ph.utexas.edu/category/2014/12/effective_sample_size.html)
 
 ---
